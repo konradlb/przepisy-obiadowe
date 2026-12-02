@@ -1,0 +1,6 @@
+{
+  "name": "Spiżarnia — Książka kucharska",
+  "description": "Minimalistyczna książka kucharska z przepisami w Markdown i mobilną listą zakupów.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
